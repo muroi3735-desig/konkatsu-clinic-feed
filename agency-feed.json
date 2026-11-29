@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-11-28T03:11:43.299647+00:00",
+  "generatedAt": "2026-11-29T01:56:51.687301+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "婚活は写真が9割!? 現役仲人が教えるプロフィール写真の重要性！",
+      "url": "https://www.youtube.com/watch?v=70ArH4ybxoo",
+      "publishedAt": "2026-11-28T13:10:01+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/70ArH4ybxoo/hqdefault.jpg",
+      "excerpt": ""
+    },
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "プレ交際相手がいるのにお見合い三昧！その婚活、本当に正しい？",
+      "url": "https://www.youtube.com/watch?v=k0bxGe4o7aw",
+      "publishedAt": "2026-11-28T10:00:21+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/k0bxGe4o7aw/hqdefault.jpg",
+      "excerpt": ""
+    },
+    {
+      "agencyId": "etoile",
+      "agencyName": "エトワールマリッジナオ",
+      "media": "ブログ",
+      "title": "【苦手なロールプレイと頑張ったご褒美】",
+      "url": "https://ameblo.jp/eri12yuka6/entry-12985906990.html",
+      "publishedAt": "2026-11-28T07:20:54+00:00",
+      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char4/610.png",
+      "excerpt": "こんにちは、エトワールマリッジナナオです。 今日はIBJの勉強会でした。参加者は8名。 設定を決めてロールプレイをしたのですが、 私はこういうのがすごーく苦手で…。 案の定、設定を無視したとんでもないロープレをしてしまい"
+    },
     {
       "agencyId": "gon",
       "agencyName": "ゴンちゃんの結婚相談所",
@@ -20,7 +50,7 @@
       "url": "https://bridal-marl.com/new/%e3%80%9041%e6%ad%b3%e7%94%b7%e6%80%a7%e3%81%8c%e3%81%94%e6%88%90%e5%a9%9a%ef%bc%81%e3%80%91%e7%a5%9e%e5%a5%88%e5%b7%9d%e3%81%8b%e3%82%89%e5%a4%a7%e9%98%aa%e3%81%ae%e7%b5%90%e5%a9%9a%e7%9b%b8%e8%ab%87/",
       "publishedAt": "2026-11-27T02:37:13+00:00",
       "thumbnail": "https://bridal-marl.com/wp-content/uploads/2026/11/S__10493992.jpg",
-      "excerpt": "【神奈川県在住・40歳男性がご成婚！】大阪の結婚相談所marlで叶えたオンライン婚活｜交際約4ヶ月で幸せなご結婚へ 「結婚したいけれど、近くに相談できる結婚相談所がない」 「仕事が忙しく、婚活のために何度も … \"【40"
+      "excerpt": "【神奈川県在住・40歳男性がご成婚！】大阪の結婚相談所marlで叶えたオンライン婚活｜交際約6ヶ月で幸せなご結婚へ 「結婚したいけれど、近くに相談できる結婚相談所がない」 「仕事が忙しく、婚活のために何度も … \"【40"
     },
     {
       "agencyId": "gon",
@@ -81,16 +111,6 @@
       "publishedAt": "2026-11-16T09:17:28+00:00",
       "thumbnail": "https://michikon.jp/wp-content/uploads/2026/11/ca914c17fb9d358cf0c1e4b7dfdd4d1c.png",
       "excerpt": "迷っていた彼が気づいた、本当に大切な人｜30代男性会員様のプロポーズ成功エピソード♡ こんにちは！ 難波・心斎橋の結婚相談所ミチ婚の十川です。 先日、30代男性会員様がプロポーズに成功されました！ 薔薇の花束とダイヤモン"
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "【婚活の現実】こんなお相手に出会ったら交際終了を考えるべき!?",
-      "url": "https://www.youtube.com/watch?v=xXwHX34Fhwo",
-      "publishedAt": "2026-11-16T02:09:59+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/xXwHX34Fhwo/hqdefault.jpg",
-      "excerpt": ""
     },
     {
       "agencyId": "marl",
@@ -181,16 +201,6 @@
       "publishedAt": "2026-10-11T10:00:11+00:00",
       "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/004.png",
       "excerpt": "こんにちは、 神戸の結婚相談所エトワールマリッジナオです💍 先日ご入会された会員さんと一緒に 入会特典のシャネルの口紅を買いに 行ってきました💄 毎日使うものだからこそ、本人の好みや お気に入りの色がありますもんね お店"
-    },
-    {
-      "agencyId": "etoile",
-      "agencyName": "エトワールマリッジナオ",
-      "media": "ブログ",
-      "title": "【婚活イベント】",
-      "url": "https://ameblo.jp/eri12yuka6/entry-12981189001.html",
-      "publishedAt": "2026-10-10T11:00:06+00:00",
-      "thumbnail": "https://stat.ameba.jp/user_images/20261010/16/eri12yuka6/ed/87/j/o1024102415830245501.jpg",
-      "excerpt": "神戸の結婚相談所 エトワールマリッジナオです 【イベントのお知らせ】 10月24日（日）開催イベントの追加募集です！ おかげさまでご好評につき、 募集は【女性あと1名様】となりました♪ 参加者の方はみなさん初対面の方ばか"
     },
     {
       "agencyId": "michikon",
