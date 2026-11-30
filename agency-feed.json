@@ -1,14 +1,24 @@
 {
-  "generatedAt": "2026-11-29T01:56:51.687301+00:00",
+  "generatedAt": "2026-11-30T02:34:45.017860+00:00",
   "errors": [],
   "items": [
     {
       "agencyId": "gon",
       "agencyName": "ゴンちゃんの結婚相談所",
       "media": "YouTube",
+      "title": "【オンラインお見合い攻略法】画面越しでも「また会いたい」と思わせる秘訣！",
+      "url": "https://www.youtube.com/watch?v=t_je-UGZbkI",
+      "publishedAt": "2026-11-30T01:40:52+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/t_je-UGZbkI/hqdefault.jpg",
+      "excerpt": ""
+    },
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
       "title": "婚活は写真が9割!? 現役仲人が教えるプロフィール写真の重要性！",
       "url": "https://www.youtube.com/watch?v=70ArH4ybxoo",
-      "publishedAt": "2026-11-28T13:10:01+00:00",
+      "publishedAt": "2026-11-29T02:35:57+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/70ArH4ybxoo/hqdefault.jpg",
       "excerpt": ""
     },
@@ -91,16 +101,6 @@
       "publishedAt": "2026-11-19T09:02:43+00:00",
       "thumbnail": "https://michikon.jp/wp-content/uploads/2026/11/dcf3cadef61299c69628bbbbb28085bc.png",
       "excerpt": "プロフィール交換会を開催しました！データだけでは見つからないご縁をつなぐ婚活サポート♡ こんにちは！ 難波・心斎橋の結婚相談所ミチ婚の十川です😊 先日、仲人同士でプロフィール交換会を開催しました！ 普段の […] 投稿 "
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "【子どもが欲しい男女必見！】子育ては想像以上に大変!? 仕事との両立は本当にできるのか？",
-      "url": "https://www.youtube.com/watch?v=6iVH9aphsNM",
-      "publishedAt": "2026-11-18T10:00:36+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/6iVH9aphsNM/hqdefault.jpg",
-      "excerpt": ""
     },
     {
       "agencyId": "michikon",
