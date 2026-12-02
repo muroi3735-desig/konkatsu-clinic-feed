@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-01T09:48:44.575473+00:00",
+  "generatedAt": "2026-12-02T16:40:29.692025+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "【婚活の真実】超モテ男性の成婚率は78.2％！でもハイスペックだけでは結婚できない！？",
+      "url": "https://www.youtube.com/watch?v=sz7O1pg5IX8",
+      "publishedAt": "2026-12-02T12:47:47+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/sz7O1pg5IX8/hqdefault.jpg",
+      "excerpt": ""
+    },
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "【結論】恋愛経験がない方が結婚しやすい？婚活のプロが徹底解説",
+      "url": "https://www.youtube.com/watch?v=P2zvbpu-by0",
+      "publishedAt": "2026-12-02T11:13:25+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/P2zvbpu-by0/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
@@ -73,16 +93,6 @@
       "excerpt": "【神奈川県在住・40歳男性がご成婚！】大阪の結婚相談所marlで叶えたオンライン婚活｜交際約6ヶ月で幸せなご結婚へ 「結婚したいけれど、近くに相談できる結婚相談所がない」 「仕事が忙しく、婚活のために何度も … \"【40"
     },
     {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "【12月の婚活必勝法】年末だからこそ差がつく！現役仲人が教える5つの婚活戦略",
-      "url": "https://www.youtube.com/watch?v=B6S6FFIAM0M",
-      "publishedAt": "2026-11-26T17:09:21+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/B6S6FFIAM0M/hqdefault.jpg",
-      "excerpt": ""
-    },
-    {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
       "media": "ブログ",
@@ -91,16 +101,6 @@
       "publishedAt": "2026-11-26T05:07:43+00:00",
       "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/011.png",
       "excerpt": "こんにちは、エトワールマリッジナナオです お見合い前に必ず聞かれる事があります 【何を話せばいいんですか？】 お見合いの日が近づくと、「何を話せばいいんだろう」と心がざわつくこと、ありますよね。 事前に質問を考えていって"
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "理想と現実のギャップを埋める！成婚者が実践している婚活の考え方",
-      "url": "https://www.youtube.com/watch?v=oDjOrykWSAM",
-      "publishedAt": "2026-11-21T10:00:25+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/oDjOrykWSAM/hqdefault.jpg",
-      "excerpt": ""
     },
     {
       "agencyId": "michikon",
