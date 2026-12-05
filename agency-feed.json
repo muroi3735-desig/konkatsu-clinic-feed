@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-04T10:36:09.900158+00:00",
+  "generatedAt": "2026-12-05T02:50:28.407452+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "etoile",
+      "agencyName": "エトワールマリッジナオ",
+      "media": "ブログ",
+      "title": "【素敵な仲間に感謝！来年開業3年目に向けて走りきります】",
+      "url": "https://ameblo.jp/eri12yuka6/entry-12986536185.html",
+      "publishedAt": "2026-12-04T11:28:54+00:00",
+      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/212.png",
+      "excerpt": "昨日はカウンセラーの忘年会でした たぶん私が一番年齢が上かも（笑） 日頃どんな活動をされているのかなど 勉強になるお話も多く、 婚活がうまくいかない会員さんに対して どうしたらいいのかも相談に乗ってくださったりと、 本当"
+    },
     {
       "agencyId": "marl",
       "agencyName": "結婚相談所marl（マール）",
@@ -191,16 +201,6 @@
       "publishedAt": "2026-10-19T12:17:39+00:00",
       "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/008.png",
       "excerpt": "神戸の結婚相談所 エトワールマリッジナオです 先日50代、60代向けのイベントにお誘いした時に、女性の方から 結婚は今更しなくてもいいけど、 これからの人生を一緒に楽しめる人がいたらいいな〜 この間 子どもに話しかけたら"
-    },
-    {
-      "agencyId": "etoile",
-      "agencyName": "エトワールマリッジナオ",
-      "media": "ブログ",
-      "title": "【AIにおすすめされた⁉️】",
-      "url": "https://ameblo.jp/eri12yuka6/entry-12981532657.html",
-      "publishedAt": "2026-10-14T00:45:56+00:00",
-      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/006.png",
-      "excerpt": "神戸の結婚相談所 エトワールマリッジナオです。 40代女性の無料相談に行ってきました。 とても笑顔の素敵な女性でした💓 以前IBJに入会していて その時は体調が悪くて、1年ほど活動 したところで退会されたそうです 最近体"
     },
     {
       "agencyId": "michikon",
