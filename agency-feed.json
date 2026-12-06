@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-05T02:50:28.407452+00:00",
+  "generatedAt": "2026-12-06T02:12:19.648380+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "3回デートしても恋愛感情が湧かない…その理由で交際終了するのはもったいない!?",
+      "url": "https://www.youtube.com/watch?v=WwmCKGvJapw",
+      "publishedAt": "2026-12-05T10:00:16+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/WwmCKGvJapw/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
@@ -91,16 +101,6 @@
       "publishedAt": "2026-11-28T07:20:54+00:00",
       "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char4/610.png",
       "excerpt": "こんにちは、エトワールマリッジナナオです。 今日はIBJの勉強会でした。参加者は8名。 設定を決めてロールプレイをしたのですが、 私はこういうのがすごーく苦手で…。 案の定、設定を無視したとんでもないロープレをしてしまい"
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "【婚活の落とし穴】何回デートしても友達止まり！恋人になるための7つの攻略法",
-      "url": "https://www.youtube.com/watch?v=c6cGssGmMSU",
-      "publishedAt": "2026-11-28T02:28:18+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/c6cGssGmMSU/hqdefault.jpg",
-      "excerpt": ""
     },
     {
       "agencyId": "marl",
