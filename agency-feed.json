@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-06T02:12:19.648380+00:00",
+  "generatedAt": "2026-12-07T02:23:38.244762+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "marl",
+      "agencyName": "結婚相談所marl（マール）",
+      "media": "ブログ",
+      "title": "【30代後半男性・半年成婚】一度の別れを乗り越えて、京都からmarlへ。もう一度の婚活でつかんだ幸せ",
+      "url": "https://bridal-marl.com/new/6162/",
+      "publishedAt": "2026-12-06T06:22:42+00:00",
+      "thumbnail": "https://bridal-marl.com/wp-content/uploads/2026/12/84FC2169-59F5-4053-81C9-C818F63C7B37-scaled.jpg",
+      "excerpt": "【30代後半男性・活動6ヶ月でご成婚】一度の別れを乗り越えて、もう一度の決意。京都からmarlへ、半年でつかんだ幸せな結婚 「やっぱり、もう一度結婚したい。」 そんな想いを胸に、京都から結婚相談所marlを選んでくださっ"
+    },
     {
       "agencyId": "gon",
       "agencyName": "ゴンちゃんの結婚相談所",
@@ -181,16 +191,6 @@
       "publishedAt": "2026-11-03T00:23:18+00:00",
       "thumbnail": "https://stat.ameba.jp/user_images/20261103/09/eri12yuka6/78/0d/j/o0967096715837918655.jpg",
       "excerpt": "神戸の結婚相談所エトワールマリッジナオです 今回は50代.60代を対象にした婚活イベントでした 今回のイベントは婚活だけではなく 私が毎月お世話になっている ヘッドマッサージを開業されている方との コラボ企画です 題して"
-    },
-    {
-      "agencyId": "marl",
-      "agencyName": "結婚相談所marl（マール）",
-      "media": "ブログ",
-      "title": "30代後半女性♡初めてのお見合い相手と活動4か月でご成婚！",
-      "url": "https://bridal-marl.com/new/30%e4%bb%a3%e5%be%8c%e5%8d%8a%e5%a5%b3%e6%80%a7%e2%99%a1%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e3%81%8a%e8%a6%8b%e5%90%88%e3%81%84%e7%9b%b8%e6%89%8b%e3%81%a8%e6%b4%bb%e5%8b%954%e3%81%8b%e6%9c%88/",
-      "publishedAt": "2026-11-01T02:24:03+00:00",
-      "thumbnail": "https://bridal-marl.com/wp-content/uploads/2026/11/S__9707551_0.jpg",
-      "excerpt": "30代後半女性♡活動4か月でご成婚！ 初めてのお見合い相手が、生涯のパートナーに♡ 今回ご紹介するのは、30代後半の女性会員様。 なんと、活動スタートからわずか4か月でご成婚となりました💍 そして、もうひ … \"30代後"
     },
     {
       "agencyId": "etoile",
