@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-07T02:23:38.244762+00:00",
+  "generatedAt": "2026-12-08T07:02:02.881332+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "初めてのお家デートで絶対に気をつけるべきこと10選！ 結婚相手としてアリかナシか!? お家デートで本性がバレる！",
+      "url": "https://www.youtube.com/watch?v=5oAPkdMjejY",
+      "publishedAt": "2026-12-08T01:12:24+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/5oAPkdMjejY/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "agencyId": "marl",
       "agencyName": "結婚相談所marl（マール）",
@@ -80,26 +90,6 @@
       "url": "https://www.youtube.com/watch?v=t_je-UGZbkI",
       "publishedAt": "2026-11-30T01:40:52+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/t_je-UGZbkI/hqdefault.jpg",
-      "excerpt": ""
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "婚活は写真が9割!? 現役仲人が教えるプロフィール写真の重要性！",
-      "url": "https://www.youtube.com/watch?v=70ArH4ybxoo",
-      "publishedAt": "2026-11-29T02:35:57+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/70ArH4ybxoo/hqdefault.jpg",
-      "excerpt": ""
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "プレ交際相手がいるのにお見合い三昧！その婚活、本当に正しい？",
-      "url": "https://www.youtube.com/watch?v=k0bxGe4o7aw",
-      "publishedAt": "2026-11-28T10:00:21+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/k0bxGe4o7aw/hqdefault.jpg",
       "excerpt": ""
     },
     {
