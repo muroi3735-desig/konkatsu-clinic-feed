@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-08T07:02:02.881332+00:00",
+  "generatedAt": "2026-12-09T05:26:31.290769+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "etoile",
+      "agencyName": "エトワールマリッジナオ",
+      "media": "ブログ",
+      "title": "【12組のマッチング成立 カクテル作りでぐっと距離が縮まったクリスマス婚活レポ】",
+      "url": "https://ameblo.jp/eri12yuka6/entry-12986983481.html",
+      "publishedAt": "2026-12-09T04:03:29+00:00",
+      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/257.png",
+      "excerpt": "こんにちは 神戸の結婚相談所 エトワールマリッジナオです 12月6日、30・40代を中心としたクリスマス婚活パーティーを開催いたしました。 結果は、なんと12組のマッチングが成立！ 第3希望までお伺いしたこともあり、おひ"
+    },
+    {
+      "agencyId": "blue-star",
+      "agencyName": "婚活サポート ブルースター",
+      "media": "ブログ",
+      "title": "55〜70歳の男性向け婚活情報サイト「熟年婚活ナビ」様に掲載されました",
+      "url": "https://www.blue-star.info/2026/12/08/navi/",
+      "publishedAt": "2026-12-08T11:23:03+00:00",
+      "thumbnail": null,
+      "excerpt": "こんにちは！ 兵庫神戸御影・元町・大阪梅田の結婚相談所ブルースター カウンセラーの山本です。 2026年12月 55〜70歳の男性向け婚活情報サイト「熟年婚活ナビ」の記事「50代の結婚相談所11社を比較｜1年の総額が安い"
+    },
     {
       "agencyId": "gon",
       "agencyName": "ゴンちゃんの結婚相談所",
@@ -183,16 +203,6 @@
       "excerpt": "神戸の結婚相談所エトワールマリッジナオです 今回は50代.60代を対象にした婚活イベントでした 今回のイベントは婚活だけではなく 私が毎月お世話になっている ヘッドマッサージを開業されている方との コラボ企画です 題して"
     },
     {
-      "agencyId": "etoile",
-      "agencyName": "エトワールマリッジナオ",
-      "media": "ブログ",
-      "title": "【これからの人生、誰とすごしたいですか？】",
-      "url": "https://ameblo.jp/eri12yuka6/entry-12982062600.html",
-      "publishedAt": "2026-10-19T12:17:39+00:00",
-      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/008.png",
-      "excerpt": "神戸の結婚相談所 エトワールマリッジナオです 先日50代、60代向けのイベントにお誘いした時に、女性の方から 結婚は今更しなくてもいいけど、 これからの人生を一緒に楽しめる人がいたらいいな〜 この間 子どもに話しかけたら"
-    },
-    {
       "agencyId": "michikon",
       "agencyName": "心斎橋の結婚相談所ミチ婚",
       "media": "ブログ",
@@ -341,16 +351,6 @@
       "publishedAt": "2026-07-19T09:00:00+00:00",
       "thumbnail": "https://www.happiness-consulting.wedding/wp-content/uploads/2026/07/img_2733.jpeg",
       "excerpt": "兵庫県西宮市甲陽園で結婚相談所をお探しの方へ。 「結婚したいけれど、出会いがない」「婚活を始めたいけれど、何からすればいいか分からない」「安心して相談できる結婚相談所を探している」 そんな方は、ハピネス婚サルティングへご"
-    },
-    {
-      "agencyId": "blue-star",
-      "agencyName": "婚活サポート ブルースター",
-      "media": "ブログ",
-      "title": "【婚活女子応援プロジェクト】始動！",
-      "url": "https://www.blue-star.info/2026/06/27/project/",
-      "publishedAt": "2026-06-27T04:33:45+00:00",
-      "thumbnail": "https://www.blue-star.info/wp/wp-content/uploads/2026/06/婚活女子-応援-プロジェクト-240x300.png",
-      "excerpt": "こんにちは！ 兵庫神戸御影・元町・大阪梅田の結婚相談所 ブルースター 代表の山本です。 ブルースターでは6月～8月の期間限定で 【婚活女子応援プロジェクト】を実施しています その名の通り。婚活女性を応援するキャンペーン😆"
     }
   ]
 }
