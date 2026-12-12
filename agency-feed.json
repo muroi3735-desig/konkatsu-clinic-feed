@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-11T10:50:38.969631+00:00",
+  "generatedAt": "2026-12-12T10:55:59.018026+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "25歳男性、結婚相談所への入会は早すぎる!? 現役仲人が教える20代婚活のメリット！",
+      "url": "https://www.youtube.com/watch?v=YZ5qPDx7__Y",
+      "publishedAt": "2026-12-12T10:00:31+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/YZ5qPDx7__Y/hqdefault.jpg",
+      "excerpt": ""
+    },
+    {
+      "agencyId": "etoile",
+      "agencyName": "エトワールマリッジナオ",
+      "media": "ブログ",
+      "title": "【来年こそ結婚したい人へキャンペーンのお知らせ】",
+      "url": "https://ameblo.jp/eri12yuka6/entry-12987216527.html",
+      "publishedAt": "2026-12-11T13:29:23+00:00",
+      "thumbnail": "https://stat.ameba.jp/user_images/20261211/22/eri12yuka6/5c/0b/j/o1024102315850949764.jpg",
+      "excerpt": "神戸の結婚相談所 エトワールマリッジナオです 📣今日は、嬉しいお知らせがあります📣 私が加盟しているIBJでは、お見合い成立件数が 100万件、成婚数が2万名を突破しました🎉 100万件のお見合いが生まれ、2万名の方が成"
+    },
     {
       "agencyId": "gon",
       "agencyName": "ゴンちゃんの結婚相談所",
@@ -93,16 +113,6 @@
       "excerpt": "兵庫県から婚活相談。活動8ヶ月で大好きな彼とご成婚♡【30代女性】 「将来は子どもを授かりたい」 そんな想いから、結婚に向けて一歩を踏み出された30代前半の女性会員様。 今回は、兵庫県からmarlにご相談いただき、活動8"
     },
     {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "【婚活の真実】超モテ男性の成婚率は78.2％！でもハイスペックだけでは結婚できない！？",
-      "url": "https://www.youtube.com/watch?v=sz7O1pg5IX8",
-      "publishedAt": "2026-12-03T01:51:46+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/sz7O1pg5IX8/hqdefault.jpg",
-      "excerpt": ""
-    },
-    {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
       "media": "ブログ",
@@ -191,16 +201,6 @@
       "publishedAt": "2026-11-13T00:49:11+00:00",
       "thumbnail": "https://bridal-marl.com/wp-content/uploads/2026/11/S__9879600.jpg",
       "excerpt": "幸せいっぱいのウェディングフォト！卒業会員様ご夫婦がmarlイベントに来てくださいました こんにちは！ 大阪・吹田の結婚相談所marl、門川です。 先日開催したmarlの会員様イベント、なんばグランド花月での新喜劇イベン"
-    },
-    {
-      "agencyId": "etoile",
-      "agencyName": "エトワールマリッジナオ",
-      "media": "ブログ",
-      "title": "【50代・60代の婚活にもときめきはある！初めてのマッチング成立に感動♡】",
-      "url": "https://ameblo.jp/eri12yuka6/entry-12983451725.html",
-      "publishedAt": "2026-11-03T00:23:18+00:00",
-      "thumbnail": "https://stat.ameba.jp/user_images/20261103/09/eri12yuka6/78/0d/j/o0967096715837918655.jpg",
-      "excerpt": "神戸の結婚相談所エトワールマリッジナオです 今回は50代.60代を対象にした婚活イベントでした 今回のイベントは婚活だけではなく 私が毎月お世話になっている ヘッドマッサージを開業されている方との コラボ企画です 題して"
     },
     {
       "agencyId": "michikon",
