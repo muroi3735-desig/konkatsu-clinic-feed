@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-18T00:21:05.811469+00:00",
+  "generatedAt": "2026-12-19T00:13:34.125257+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "marl",
+      "agencyName": "結婚相談所marl（マール）",
+      "media": "ブログ",
+      "title": "結婚相談所は40代でも成婚できる？成婚事例と選び方を解説",
+      "url": "https://bridal-marl.com/blog/marriageagency-40s/",
+      "publishedAt": "2026-12-18T13:09:30+00:00",
+      "thumbnail": "https://bridal-marl.com/wp-content/uploads/2025/12/20260123111302.png",
+      "excerpt": "結婚相談所は、40代の方も成婚を目指せる場所です。入会を考え始めた段階では、「断られ続けたら今より自信をなくしそう」「料金を払っても成婚できなかったらどうしよう」と不安を感じる方も少なくありません。marlで成婚された4"
+    },
+    {
+      "agencyId": "marl",
+      "agencyName": "結婚相談所marl（マール）",
+      "media": "ブログ",
+      "title": "結婚相談所は30代の婚活におすすめ？始める時期と選び方を解説",
+      "url": "https://bridal-marl.com/blog/marriageagency-30s/",
+      "publishedAt": "2026-12-18T12:54:59+00:00",
+      "thumbnail": "https://bridal-marl.com/wp-content/uploads/2025/12/20260123111302.png",
+      "excerpt": "結婚相談所は、30代の婚活におすすめです。30代の方は、自分の年齢に合わせて活動する期間や希望条件を先に決めておくと、婚活をスムーズに進められます。 入会前は出会える相手の幅が分からないため、「34歳からでも間に合うのか"
+    },
     {
       "agencyId": "gon",
       "agencyName": "ゴンちゃんの結婚相談所",
@@ -181,26 +201,6 @@
       "publishedAt": "2026-11-16T09:17:28+00:00",
       "thumbnail": "https://michikon.jp/wp-content/uploads/2026/11/ca914c17fb9d358cf0c1e4b7dfdd4d1c.png",
       "excerpt": "迷っていた彼が気づいた、本当に大切な人｜30代男性会員様のプロポーズ成功エピソード♡ こんにちは！ 難波・心斎橋の結婚相談所ミチ婚の十川です。 先日、30代男性会員様がプロポーズに成功されました！ 薔薇の花束とダイヤモン"
-    },
-    {
-      "agencyId": "marl",
-      "agencyName": "結婚相談所marl（マール）",
-      "media": "ブログ",
-      "title": "【30代女性の成婚体験談】人を好きになれない・恋愛に時間がかかる私が婚活7ヶ月でご成婚♡｜大阪・吹田の結婚相談所marl",
-      "url": "https://bridal-marl.com/new/%e4%ba%ba%e3%82%92%e5%a5%bd%e3%81%8d%e3%81%ab%e3%81%aa%e3%82%8b%e3%81%ae%e3%81%ab%e6%99%82%e9%96%93%e3%81%8c%e3%81%8b%e3%81%8b%e3%82%8b%e7%a7%81%e3%81%8c%e3%80%81%e5%a9%9a%e6%b4%bb6%e3%83%b6%e6%9c%88/",
-      "publishedAt": "2026-11-14T12:42:32+00:00",
-      "thumbnail": "https://bridal-marl.com/wp-content/uploads/2026/11/S__10059781_0.jpg",
-      "excerpt": "【30代女性の成婚体験談】人を好きになれない私が婚活7ヶ月でご成婚♡｜大阪・吹田の結婚相談所marl 「人を好きになるまでに時間がかかる」 「いい人だと思うけれど、恋愛感情がなかなか湧かない」 「マッチングアプリを使って"
-    },
-    {
-      "agencyId": "marl",
-      "agencyName": "結婚相談所marl（マール）",
-      "media": "ブログ",
-      "title": "結婚相談所ってこんなに楽しいの？成婚者と婚活中の会員様が集まった特別な一日！",
-      "url": "https://bridal-marl.com/new/%e7%b5%90%e5%a9%9a%e7%9b%b8%e8%ab%87%e6%89%80%e3%81%a3%e3%81%a6%e3%81%93%e3%82%93%e3%81%aa%e3%81%ab%e6%a5%bd%e3%81%97%e3%81%84%e3%81%ae%ef%bc%9f%e6%88%90%e5%a9%9a%e8%80%85%e3%81%a8%e5%a9%9a%e6%b4%bb/",
-      "publishedAt": "2026-11-13T04:55:16+00:00",
-      "thumbnail": "https://bridal-marl.com/wp-content/uploads/2026/11/20261112-1.png",
-      "excerpt": "結婚相談所ってこんなに楽しいの？成婚者ファミリーも参加！笑顔あふれるmarl新喜劇＆交流会を開催！ こんにちは！ 結婚相談所marl（マール）です。 11月9日、会員様との交流イベントとして、なんばグランド花月での新喜劇"
     },
     {
       "agencyId": "michikon",
