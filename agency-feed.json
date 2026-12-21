@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-19T23:48:11.148267+00:00",
+  "generatedAt": "2026-12-21T00:19:03.310170+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "etoile",
+      "agencyName": "エトワールマリッジナオ",
+      "media": "ブログ",
+      "title": "【号泣のベールダウンと私が結婚相談所を始めた原点】",
+      "url": "https://ameblo.jp/eri12yuka6/entry-12988030968.html",
+      "publishedAt": "2026-12-20T08:49:16+00:00",
+      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/005.png",
+      "excerpt": "先日、長女の結婚式を無事に迎えることができました ウェディングプランナーとして、普段はたくさんの幸せな お式をお手伝いしている娘。 そんな娘がいよいよ自分の晴れ舞台に立つ日がやってきて 親として本当に胸がいっぱいになる1"
+    },
     {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
@@ -151,16 +161,6 @@
       "publishedAt": "2026-12-06T06:22:42+00:00",
       "thumbnail": "https://bridal-marl.com/wp-content/uploads/2026/12/20261216-8-scaled.png",
       "excerpt": "【30代後半男性・活動6ヶ月でご成婚】一度の別れを乗り越えて、もう一度の決意。京都からmarlへ、半年でつかんだ幸せな結婚 「やっぱり、もう一度結婚したい。」 そんな想いを胸に、京都から結婚相談所marlを選んでくださっ"
-    },
-    {
-      "agencyId": "etoile",
-      "agencyName": "エトワールマリッジナオ",
-      "media": "ブログ",
-      "title": "【素敵な仲間に感謝！来年開業3年目に向けて走りきります】",
-      "url": "https://ameblo.jp/eri12yuka6/entry-12986536185.html",
-      "publishedAt": "2026-12-04T11:28:54+00:00",
-      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/212.png",
-      "excerpt": "昨日はカウンセラーの忘年会でした たぶん私が一番年齢が上かも（笑） 日頃どんな活動をされているのかなど 勉強になるお話も多く、 婚活がうまくいかない会員さんに対して どうしたらいいのかも相談に乗ってくださったりと、 本当"
     },
     {
       "agencyId": "marl",
