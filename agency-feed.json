@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-21T00:19:03.310170+00:00",
+  "generatedAt": "2026-12-22T02:36:44.818343+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "etoile",
+      "agencyName": "エトワールマリッジナオ",
+      "media": "ブログ",
+      "title": "【私の好きなもの】",
+      "url": "https://ameblo.jp/eri12yuka6/entry-12988136553.html",
+      "publishedAt": "2026-12-21T09:51:16+00:00",
+      "thumbnail": "https://stat.ameba.jp/user_images/20261221/18/eri12yuka6/90/69/j/o1024102415853974061.jpg",
+      "excerpt": "今日は私の好きなものを紹介します さくら夙川にある sherrys_zakka さん とても可愛いくてオシャレ✨ アクセサリーがたくさんあって、見ているだけで癒されます。付けていると、なんだかモチベーションも上がるんです"
+    },
     {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
@@ -121,26 +131,6 @@
       "publishedAt": "2026-12-11T02:08:06+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/vbKjsqNuzts/hqdefault.jpg",
       "excerpt": ""
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "結婚すれば幸せになれるは嘘？独身VS既婚のリアルな幸福論",
-      "url": "https://www.youtube.com/watch?v=AtaeNrxtirE",
-      "publishedAt": "2026-12-09T10:00:14+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/AtaeNrxtirE/hqdefault.jpg",
-      "excerpt": ""
-    },
-    {
-      "agencyId": "etoile",
-      "agencyName": "エトワールマリッジナオ",
-      "media": "ブログ",
-      "title": "【12組のマッチング成立 カクテル作りでぐっと距離が縮まったクリスマス婚活レポ】",
-      "url": "https://ameblo.jp/eri12yuka6/entry-12986983481.html",
-      "publishedAt": "2026-12-09T04:03:29+00:00",
-      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/257.png",
-      "excerpt": "こんにちは 神戸の結婚相談所 エトワールマリッジナオです 12月6日、30・40代を中心としたクリスマス婚活パーティーを開催いたしました。 結果は、なんと12組のマッチングが成立！ 第3希望までお伺いしたこともあり、おひ"
     },
     {
       "agencyId": "blue-star",
