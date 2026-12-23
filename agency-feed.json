@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-22T02:36:44.818343+00:00",
+  "generatedAt": "2026-12-23T01:11:02.536116+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "etoile",
+      "agencyName": "エトワールマリッジナオ",
+      "media": "ブログ",
+      "title": "【婚活で1番大事なもの】",
+      "url": "https://ameblo.jp/eri12yuka6/entry-12988134425.html",
+      "publishedAt": "2026-12-22T22:00:18+00:00",
+      "thumbnail": "https://stat.ameba.jp/user_images/20261221/18/eri12yuka6/71/f5/j/o1024102415853966962.jpg?cax=1280-720",
+      "excerpt": "婚活で一番迷うのは、条件ですか？それとも気持ちですか？ 年収や年齢、住む場所。条件を見ていくと、だんだん「この人でいいのかな」と分からなくなってしまうことがあります。 でも、一緒に暮らしていくときに大事なのは、条件だけで"
+    },
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "【IBJ衝撃データ】20代の52.8％がたった2か月で結婚相手と出会う！加速するタイパ婚活の実態とは？",
+      "url": "https://www.youtube.com/watch?v=vlLkrgwOB88",
+      "publishedAt": "2026-12-22T10:47:10+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/vlLkrgwOB88/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
@@ -110,26 +130,6 @@
       "url": "https://www.youtube.com/watch?v=YZ5qPDx7__Y",
       "publishedAt": "2026-12-12T10:00:31+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/YZ5qPDx7__Y/hqdefault.jpg",
-      "excerpt": ""
-    },
-    {
-      "agencyId": "etoile",
-      "agencyName": "エトワールマリッジナオ",
-      "media": "ブログ",
-      "title": "【来年こそ結婚したい人へキャンペーンのお知らせ】",
-      "url": "https://ameblo.jp/eri12yuka6/entry-12987216527.html",
-      "publishedAt": "2026-12-11T13:29:23+00:00",
-      "thumbnail": "https://stat.ameba.jp/user_images/20261211/22/eri12yuka6/5c/0b/j/o1024102315850949764.jpg",
-      "excerpt": "神戸の結婚相談所 エトワールマリッジナオです 📣今日は、嬉しいお知らせがあります📣 私が加盟しているIBJでは、お見合い成立件数が 100万件、成婚数が2万名を突破しました🎉 100万件のお見合いが生まれ、2万名の方が成"
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "【33歳女性の婚活相談】「私、今までモテてきました」高年収イケメンと結婚できますか？",
-      "url": "https://www.youtube.com/watch?v=vbKjsqNuzts",
-      "publishedAt": "2026-12-11T02:08:06+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/vbKjsqNuzts/hqdefault.jpg",
       "excerpt": ""
     },
     {
