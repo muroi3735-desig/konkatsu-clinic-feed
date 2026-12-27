@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-26T01:00:32.902209+00:00",
+  "generatedAt": "2026-12-27T00:29:49.126853+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "現役仲人がアラフォー女性として婚活するなら、こう動きます！",
+      "url": "https://www.youtube.com/watch?v=GUX2PDHBS4s",
+      "publishedAt": "2026-12-26T10:00:22+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/GUX2PDHBS4s/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "agencyId": "marl",
       "agencyName": "結婚相談所marl（マール）",
