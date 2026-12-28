@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-27T00:29:49.126853+00:00",
+  "generatedAt": "2026-12-28T00:50:18.855290+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "etoile",
+      "agencyName": "エトワールマリッジナオ",
+      "media": "ブログ",
+      "title": "【LCIQを勉強して、会員さんに還元したい】",
+      "url": "https://ameblo.jp/eri12yuka6/entry-12988697293.html",
+      "publishedAt": "2026-12-27T09:18:01+00:00",
+      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/005.png",
+      "excerpt": "神戸結婚相談所 エトワールマリッジナオです 今日は、私自身の新しい挑戦について書いていきたいと思います これから私は、LCIQ診断について勉強していくことにしました LCIQ診断は、恋愛におけるコミュニケーション力を、認"
+    },
     {
       "agencyId": "gon",
       "agencyName": "ゴンちゃんの結婚相談所",
@@ -161,16 +171,6 @@
       "publishedAt": "2026-12-14T11:56:32+00:00",
       "thumbnail": "https://bridal-marl.com/wp-content/uploads/2026/12/S__11043035.jpg",
       "excerpt": "40歳からの婚活スタート！プロフィール写真の撮影同行で見つけた新しい魅力♡ こんにちは。 大阪・北摂・吹田を中心に全国オンライン対応している結婚相談所marl（マール）の門川淑恵です。 今回は、婚活をスタートされた40歳"
-    },
-    {
-      "agencyId": "etoile",
-      "agencyName": "エトワールマリッジナオ",
-      "media": "ブログ",
-      "title": "娘の結婚式",
-      "url": "https://ameblo.jp/eri12yuka6/entry-12987435158.html",
-      "publishedAt": "2026-12-13T23:55:58+00:00",
-      "thumbnail": "https://stat100.ameba.jp/blog/ucs/img/char/char3/005.png",
-      "excerpt": "今日は長女の結婚式です🕊️ 入ったところから2人の付き合う きっかけになったDisneyの世界 楽しみです これは開くと席次表になってます"
     },
     {
       "agencyId": "blue-star",
