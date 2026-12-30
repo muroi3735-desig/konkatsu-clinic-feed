@@ -1,11 +1,6 @@
 {
-  "generatedAt": "2026-12-29T03:33:29.566902+00:00",
-  "errors": [
-    {
-      "agencyId": "gon",
-      "error": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "generatedAt": "2026-12-30T01:49:00.713619+00:00",
+  "errors": [],
   "items": [
     {
       "agencyId": "etoile",
@@ -156,16 +151,6 @@
       "publishedAt": "2026-12-18T12:54:59+00:00",
       "thumbnail": "https://bridal-marl.com/wp-content/uploads/2025/12/20260123111302.png",
       "excerpt": "結婚相談所は、30代の婚活におすすめです。30代の方は、自分の年齢に合わせて活動する期間や希望条件を先に決めておくと、婚活をスムーズに進められます。 入会前は出会える相手の幅が分からないため、「34歳からでも間に合うのか"
-    },
-    {
-      "agencyId": "gon",
-      "agencyName": "ゴンちゃんの結婚相談所",
-      "media": "YouTube",
-      "title": "優しいだけが良い仲人じゃない！会員サポートで絶対に譲れないこと",
-      "url": "https://www.youtube.com/watch?v=zQ-AjzRqHd4",
-      "publishedAt": "2026-12-16T10:00:30+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/zQ-AjzRqHd4/hqdefault.jpg",
-      "excerpt": ""
     },
     {
       "agencyId": "marl",
