@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-30T01:49:00.713619+00:00",
+  "generatedAt": "2026-12-31T01:34:40.687147+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "【婚活の落とし穴】運転中に本性がバレる！ドライブデートで交際終了になる男",
+      "url": "https://www.youtube.com/watch?v=j6pPmkeA4GU",
+      "publishedAt": "2026-12-30T10:00:00+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/j6pPmkeA4GU/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
