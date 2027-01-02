@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2027-01-01T01:50:55.240812+00:00",
+  "generatedAt": "2027-01-02T01:53:31.776395+00:00",
   "errors": [],
   "items": [
+    {
+      "agencyId": "gon",
+      "agencyName": "ゴンちゃんの結婚相談所",
+      "media": "YouTube",
+      "title": "2027年の婚活市場はこう変わる！大胆予想します！",
+      "url": "https://www.youtube.com/watch?v=PdpFcA6e4yI",
+      "publishedAt": "2027-01-01T21:34:21+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/PdpFcA6e4yI/hqdefault.jpg",
+      "excerpt": ""
+    },
     {
       "agencyId": "etoile",
       "agencyName": "エトワールマリッジナオ",
